@@ -5,18 +5,8 @@ layout: compress
 {% include base_path %}
 
 <!doctype html>
-<html lang="{{ site.locale | slice: 0,2 }}" class="no-js">
+<html lang="{{ site.locale | slice: 0,2 }}" class="no-js"{% if site.site_theme == "dark" %} data-theme="dark"{% endif %}>
   <head>
-    <!-- Global site tag (gtag.js) - Google Analytics -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=UA-150910512-1"></script>
-    <script>
-      window.dataLayer = window.dataLayer || [];
-      function gtag(){dataLayer.push(arguments);}
-      gtag('js', new Date());
-
-      gtag('config', 'UA-150910512-1');
-    </script>
-
     {% include head.html %}
     {% include head/custom.html %}
   </head>
@@ -27,8 +17,6 @@ layout: compress
     {% include masthead.html %}
 
     {{ content }}
-
-    </script>
 
     <div class="page__footer">
       <footer>
