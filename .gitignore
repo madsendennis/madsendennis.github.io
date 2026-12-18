@@ -22,8 +22,8 @@ package-lock.json
 # Ignore files created by MacOS
 .DS_Store
 
-# Ignore the main.min.js since it should be built as part of jekyll-build.yml
-assets/js/main.min.js
+# main.min.js is built and committed to the repo so the legacy GitHub Pages
+# build (which does not run npm) ships a working site
 
 # Local build caches
 .jekyll-cache/
